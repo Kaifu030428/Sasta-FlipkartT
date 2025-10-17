@@ -1,0 +1,14 @@
+import React from "react";
+
+const UserCard = ({ user }) => {
+  return (
+    <div className="user-card">
+      <h3>{user.fullname}</h3>
+      <p>Email: {user.email}</p>
+      <p>Mobile: {user.mobile}</p>
+      <p>Role: {user.role}</p>
+    </div>
+  );
+};
+
+export default UserCard;
